@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanjavur Blog</title>
+    <link rel="icon" type="img" href="periya.png">
+    <style>
+        .tb{
+            color: rgb(194, 153, 101);
+            text-align: center;
+        }
+        .tp{
+            color: rgb(56, 51, 46);
+            background-color: burlywood;
+            text-align: center;
+        }
+        .im{
+          display: flex; /*  itha use panna tha antha order la varom */  /*  im na naa kututha class name  */
+           justify-content: center;  /*  ithu center la place panna */
+           gap: 20px;
+        }
+        .in{
+            text-align: center;
+        }
+       .in p{
+        background-color: burlywood; /*  itha text bg */
+       }
+       .in img{
+        border: 4px solid burlywood;/*  ithu img border */
+       }
+       .foot{
+        width: 100%;
+        object-fit: cover; 
+       }
+       .frame{
+        background-color: burlywood;
+         border: 4px solid burlywood;
+    }
+    .footer {
+  background-image: url(footer.jpg);
+  /* background-size: cover;
+  background-position: center; */
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  /* opacity: 80%; */
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+
+.footer{
+  position: relative;
+  color: rgb(26, 21, 21);
+  font-size: 18px;
+  font-weight: 500;
+  justify-content: center;
+  padding-top: 0;
+}
+.footer-text{
+   
+    margin-top: 70px;
+}
+   
+       /* *{
+        animation-name: fade;
+        animation-duration: 15s;
+        animation-iteration-count: 1;
+       }
+       @keyframes fade
+        from{
+            
+        } */
+        
+       /* .foot{
+        
+        animation-name: foote;
+        animation-duration: 15s;
+        animation-iteration-count: infinite;
+       }
+       @keyframes foote{
+        from{
+            position: relative;
+           padding-left: 2000px;
+        }
+        to{
+            padding-right:100px;
+        }
+       }  */
+    </style>
+</head>
+<body>
+    <img class="foot" src="footer.jpg" alt="">
+    <h1 class="tb">Thajavur <em style="color: rgb(127, 108, 95);">Blogs</em></h1><br>
+    <h2 class="tp"><i>Tourist Places</i></h2><br>
+    <div class="im">
+        <div class="in">
+    <a href="https://en.wikipedia.org/wiki/Brihadisvara_Temple" target="_blank"><img src="periya.png" height="250px" width="400px" title="Brihadeeswara Temple" alt="Brihadeeswara Temple"></a>
+    <p ><i>Brihadeeswara Temple</i></p>
+        </div>
+        <div class="in">
+    <a href="https://en.wikipedia.org/wiki/Thanjavur_Maratha_Palace" target="_blank"><img src="palace.jpg" height="250px" width="400px" title="Thanjavur Maratha Palace" alt="Thanjavur Maratha Palace"></a>
+    <p ><i>Thanjavur Maratha Palace</i></p>
+        </div>
+        <div class="in">
+    <a href="https://en.wikipedia.org/wiki/Saraswathi_Mahal_Library" target="_blank"><img src="mahal.jpg" height="250px" width="400px" title="Saraswathi Mahal Library" alt="Saraswathi Mahal Library"></a>
+    <p ><i>Saraswathi Mahal Library</i></p>
+        </div>
+    </div>
+
+
+    <h2 class="tp"><i>Famous for</i></h2><br>
+    <div class="im">
+        <div class="in">
+    <a href="https://en.wikipedia.org/wiki/Thanjavur_painting" target="_blank"><img src="paint.webp" height="250px" width="400px" title="Tanjore Paintings" alt="Tanjore Paintings"></a>
+    <p ><i>Tanjore Paintings</i></p>
+        </div>
+        <div class="in">
+    <a href="https://www.quora.com/Why-is-Thanjavur-called-the-rice-bowl-of-Tamil-Nadu" target="_blank"><img src="rice.jpg" height="250px" width="400px" title="Rice Bowl of Tamil Nadu" alt="Rice Bowl of Tamil Nadu"></a>
+    <p ><i>Rice Bowl of Tamil Nadu</i></p>
+        </div>
+        <div class="in">
+    <a href="https://en.wikipedia.org/wiki/Thanjavur_doll" target="_blank"><img src="doll.jpg" height="250px" width="400px" title="Dancing dolls" alt="Dancing dolls"></a>
+    <p ><i>Dancing dolls</i></p>
+        </div>
+    </div><br>
+     <h2 class="tp"><i>About Thanjavur</i></h2><br>
+    <iframe src="https://en.wikipedia.org/wiki/Thanjavur" frameborder="1"width="80%" height="400px" class="frame" style="border: 4px solid burlywood; position: relative; padding-left:150px;padding-right: 150px;"></iframe>
+    <br>
+    <!-- <h2 class="tp"><i>History of Thanjavur</i></h2><br>
+    <iframe src="https://thanjavur.nic.in/cholas-history/" frameborder="1"></iframe> -->
+    &nbsp;
+    <footer class="footer">
+  <div class="footer-text" style="background-color: burlywood;">
+    © Vebbox | All Rights Reserved
+  </div>
+
+</footer>
+    
+</body>
+</html>
